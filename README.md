@@ -1,0 +1,2 @@
+# life-insurance-benefit-finder
+USA life insurance policy discovery app — guides users through locating unclaimed life insurance benefits and policies.
